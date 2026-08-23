@@ -1,0 +1,23 @@
+2026-08-23 17:25:25,656 | INFO | __main__ | Бот «Мемологія UA» запущено
+2026-08-23 17:25:25,704 | INFO | aiogram.dispatcher | Start polling
+2026-08-23 17:25:25,756 | INFO | aiogram.dispatcher | Run polling for bot @memologi_game_bot id=8925761118 - 'Memologi'
+2026-08-23 17:25:41,845 | INFO | aiogram.event | Update id=696105358 is handled. Duration 250 ms by bot id=8925761118
+2026-08-23 17:25:43,523 | INFO | aiogram.event | Update id=696105359 is handled. Duration 172 ms by bot id=8925761118
+2026-08-23 17:25:45,680 | INFO | aiogram.event | Update id=696105360 is handled. Duration 125 ms by bot id=8925761118
+2026-08-23 17:25:49,422 | INFO | aiogram.event | Update id=696105361 is handled. Duration 141 ms by bot id=8925761118
+2026-08-23 17:25:51,443 | INFO | aiogram.event | Update id=696105362 is handled. Duration 61 ms by bot id=8925761118
+2026-08-23 17:26:16,423 | INFO | aiogram.event | Update id=696105363 is handled. Duration 202 ms by bot id=8925761118
+2026-08-23 17:26:19,955 | INFO | aiogram.event | Update id=696105364 is handled. Duration 155 ms by bot id=8925761118
+2026-08-23 17:26:21,659 | INFO | services.game_manager | [room YUBP] старт гри (story_chain), гравців: 3, соло: False
+2026-08-23 17:26:22,086 | INFO | aiogram.event | Update id=696105365 is handled. Duration 500 ms by bot id=8925761118
+2026-08-23 17:26:43,823 | INFO | aiogram.event | Update id=696105366 is handled. Duration 77 ms by bot id=8925761118
+2026-08-23 17:26:45,364 | INFO | aiogram.event | Update id=696105367 is handled. Duration 92 ms by bot id=8925761118
+2026-08-23 17:27:21,985 | INFO | services.game_manager | [room YUBP] таймер збору спрацював
+2026-08-23 17:27:21,985 | INFO | services.game_manager | [room YUBP r1] збір завершено, стікерів/фрагментів: 2
+2026-08-23 17:28:00,530 | INFO | aiogram.event | Update id=696105368 is handled. Duration 172 ms by bot id=8925761118
+2026-08-23 17:28:08,436 | INFO | aiogram.event | Update id=696105369 is handled. Duration 77 ms by bot id=8925761118
+2026-08-23 17:28:14,619 | INFO | aiogram.event | Update id=696105370 is handled. Duration 61 ms by bot id=8925761118
+2026-08-23 17:29:28,032 | INFO | aiogram.event | Update id=696105371 is handled. Duration 139 ms by bot id=8925761118
+2026-08-23 17:29:32,429 | INFO | aiogram.event | Update id=696105372 is handled. Duration 77 ms by bot id=8925761118
+2026-08-23 17:30:12,222 | INFO | aiogram.event | Update id=696105373 is handled. Duration 77 ms by bot id=8925761118
+2026-08-23 17:30:14,497 | INFO | aiogram.event | Update id=696105374 is handled. Duration 94 ms by bot id=8925761118

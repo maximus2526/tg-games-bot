@@ -1,0 +1,9 @@
+services:
+  bot:
+    build: .
+    container_name: memologia-bot
+    restart: unless-stopped
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN}
+    volumes:
+      - ./data:/app/data

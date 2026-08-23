@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile constants.py keyboards/lobby.py handlers/lobby.py services/game_manager.py)",
+      "Bash(python -m py_compile services/game_manager.py)",
+      "PowerShell(Get-CimInstance Win32_Process -Filter \"Name = 'python.exe'\")"
+    ]
+  }
+}
